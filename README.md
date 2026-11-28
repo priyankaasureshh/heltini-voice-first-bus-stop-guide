@@ -3,7 +3,8 @@
 
 A voice-first guide for people riding BMTC city buses in Bangalore who don't know which stop to get down at. Scan a QR poster inside the bus, say where you are going, and Heltini tells you each stop, warns you two stops early and says **"Get down now!"**. No login, no app download, no backend.
 
-**Live link:** _add your GitHub Pages link here_  ·  **Demo video:** _add your YouTube link here_
+**Live link:** https://priyankaasureshh.github.io/heltini-voice-first-bus-stop-guide/  ·
+**Demo video:** _add your YouTube link here_
 
 ## Who it is for
 Newcomers who can't read Kannada, riders too shy to ask the conductor, and older riders who know only old stop names. Works in English, Kannada and Hindi.
