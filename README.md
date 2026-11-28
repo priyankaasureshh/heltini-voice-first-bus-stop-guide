@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+ 
 # Heltini (ಹೇಳ್ತೀನಿ) – "I'll tell you"
 
 A voice-first guide for people riding BMTC city buses in Bangalore who don't know which stop to get down at. Scan a QR poster inside the bus, say where you are going, and Heltini tells you each stop, warns you two stops early and says **"Get down now!"**. No login, no app download, no backend.
